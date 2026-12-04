@@ -38,6 +38,7 @@ import { IndexFreshness } from '../components/IndexFreshness';
 import { MarkerRulesPanel } from '../components/MarkerRulesPanel';
 import { SetMarkerDialog } from '../components/SetMarkerDialog';
 import { LicenceBanner } from '../components/LicenceBanner';
+import { TodoRetirementNotice } from '../components/TodoRetirementNotice';
 import { useProseStyles } from '../components/prose';
 import { SignInPrompt } from '../components/SignInPrompt';
 import { changesNeedWiderScreen } from '../components/widerScreen';
@@ -564,6 +565,8 @@ export function Workbench() {
       {/* Inside the Workbench, above the table, so the Tenant Overview does not repeat it: what it
           says is about one person's own Licence, and that screen is about the organisation. */}
       <LicenceBanner />
+
+      <TodoRetirementNotice />
 
       <IndexFreshness
         status={statusData}

@@ -24,6 +24,7 @@ version. See [docs/status.md](status.md) for what works today.
 - Renaming a hashtag takes its emoji with it, and undoing the rename brings it back.
 - Folding two hashtags that carry different emoji into one asks which emoji survives before it will run.
 - A Licence Banner on the Workbench says when your trial is running and names the date it ends.
+- The Workbench says that Microsoft is retiring the To Do apps on 30 June 2027 and that your tasks will not move to Planner on their own, with a link to Microsoft's announcement. You can dismiss it, and it stays dismissed in that browser.
 - The screen that says your access has ended now offers a way to buy TodoWerk, in a browser, when there is one.
 - Your organisation's page names the licence that covers you and the date it runs to.
 - The browser Workbench follows your operating system into dark mode, and changes with it while the page is open.
