@@ -67,7 +67,16 @@ function useHandbookDestination(href: string): HandbookDestination {
  * Handbook is a thing to read beside it. In the Teams tab it opens the person's own browser,
  * through the same host call the way out of the frame uses.
  */
-export function HandbookLink({ href, className, children }: HandbookLinkProps) {
+export function HandbookLink(props: HandbookLinkProps) {
+  return <OutOfFrameLink {...props} />;
+}
+
+/**
+ * Any link that has to leave the frame it is clicked in, with the same behaviour as a Handbook
+ * link: a new tab in the browser, the person's own browser inside the Teams tab. For pages that are
+ * not TodoWerk's, such as Microsoft's own announcements, which refuse to be framed as well.
+ */
+export function OutOfFrameLink({ href, className, children }: HandbookLinkProps) {
   const styles = useStyles();
   const { url, outOfFrame } = useHandbookDestination(href);
 
